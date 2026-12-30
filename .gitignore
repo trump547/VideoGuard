@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+local.properties
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+dist/
+*.log
+pin.txt
+test_prefs.xml
+reset_prefs.xml
+final_prefs.xml
+ui.xml
