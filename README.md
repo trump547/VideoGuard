@@ -6,6 +6,8 @@
 
 GitHub 仓库：https://github.com/trump547/VideoGuard
 
+直接下载 APK：[GitHub Releases](https://github.com/trump547/VideoGuard/releases/latest)
+
 ## 功能
 
 - 所有受控视频 App **共享每日额度**
@@ -51,7 +53,7 @@ ColorOS 16 对后台应用有严格的省电管控。实测：只加入系统“
 
 ## 使用步骤
 
-1. 安装 APK：自行编译后执行 `adb install -r app/build/outputs/apk/debug/app-debug.apk`（本机已有构建产物 `dist/VideoGuard-1.0.apk`，该目录不提交到 Git）
+1. 安装 APK：从 GitHub Releases 下载 `VideoGuard-1.0.apk`，或自行编译后执行 `adb install -r app/build/outputs/apk/debug/app-debug.apk`（本机 `dist/` 目录不提交到 Git）
 2. 打开应用，在“必要权限”区逐项授权：使用情况访问、显示在其他应用上层、通知、电池优化白名单；再按上一节设置 ColorOS 的后台行为和后台弹出界面
 3. 授权完成后回到应用，守护服务会自动启动；也可以点“启动”按钮
 4. 在“受控应用”里勾选要限制的视频 App，其他 App 可点“更多应用…”添加
